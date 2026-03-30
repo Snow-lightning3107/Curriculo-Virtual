@@ -1,11 +1,33 @@
-*{text-align: center;}
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lora';
+}
 
 body{
-    background-color: #42D9FF; 
+    background-color: #0f5ced;
+    display: flex; 
+    justify-content: center;
+    text-align: center;
+    line-height: 1.5;
 }
 main {
-    background-color: black;
-    border-radius: black;
-    padding: 20px;
-    
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    width: 750px;
+    height: 700px;
+    margin-top: 100px;
+}
+
+#foto{
+    width: 200px;
+    border-radius: 50%;
+    margin-top: -100px;
+    border: 5px solid #ffffff;
+}
+
+img{
+    width: 80px;
 }
